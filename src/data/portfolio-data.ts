@@ -1,14 +1,25 @@
+
 export const portfolioData = {
   name: "Dharanesh",
   fullName: "Kanchustambham Dharanesh",
-  roles: ["Full Stack Web Developer", "Mobile App Developer", "SAP Technical Consultant"],
-  tagline: "Building elegant interfaces & solving real-world problems with code.",
+
+  roles: [
+    "Full Stack Web Developer",
+    "Mobile App Developer",
+  ],
+
+  tagline:
+    "Building elegant interfaces & solving real-world problems with code.",
+
   about:
-    "I'm a passionate Full-Stack Developer who thrives on turning complex problems into clean, intuitive digital experiences. With expertise spanning React, Node.js, and SAP-ABAP, I bridge the gap between modern web technologies and enterprise solutions. I believe great software isn't just functional — it's crafted with care, precision, and a deep understanding of the people who use it.",
+    "I'm a passionate Full-Stack Developer who thrives on turning complex problems into clean, intuitive digital experiences. With expertise spanning React, Node.js, and modern web technologies, I turn ideas into reliable, user-focused applications. I believe great software isn't just functional — it's crafted with care, precision, and a deep understanding of the people who use it.",
+
   email: "dharaneshk2003@gmail.com",
   github: "https://github.com/dharaneshk2003/",
-  linkedin: "https://www.linkedin.com/in/kanchustambham-dharanesh/",
-  resumeUrl: "https://portifolio-zeta-umber-68.vercel.app/assets/resume-eJRl5MTU.pdf",
+  linkedin:
+    "https://www.linkedin.com/in/kanchustambham-dharanesh/",
+  resumeUrl:
+    "https://portifolio-zeta-umber-68.vercel.app/assets/resume-eJRl5MTU.pdf",
 
   skills: {
     frontend: [
@@ -18,112 +29,241 @@ export const portfolioData = {
       { name: "React.js", level: 85 },
       { name: "TypeScript", level: 80 },
       { name: "React Native", level: 82 },
-      { name: "Next.js", level: 85 }
+      { name: "Next.js", level: 85 },
     ],
+
     backend: [
       { name: "Node.js", level: 82 },
       { name: "Express.js", level: 80 },
       { name: "MongoDB", level: 78 },
       { name: "REST APIs", level: 85 },
     ],
+
     mobile: [
       { name: "React Native", level: 70 },
       { name: "Expo", level: 65 },
     ],
-    sapAbap: [
-      { name: "SAP ABAP", level: 75 },
-      { name: "ALV Reports", level: 70 },
-    ],
+
     languages: [
       { name: "Python", level: 75 },
       { name: "Java", level: 75 },
-      {name:"SQL",level:80},
+      { name: "SQL", level: 80 },
     ],
+
     tools: [
       { name: "GitHub & GitHub Desktop", level: 83 },
       { name: "VS Code", level: 90 },
       { name: "Postman", level: 80 },
-      {name:"Andriod Studio",level:75},
+      { name: "Android Studio", level: 75 },
     ],
   },
 
   experience: [
     {
+      role: "Programmer Analyst",
+      company: "Cognizant Technology Solutions",
+      period: "July 2026 — Present",
+      location: "Hyderabad, Telangana",
+      description:
+        "Working as a Programmer Analyst at Cognizant Technology Solutions.",
+      highlights: [],
+    },
+    {
       role: "Programmer Analyst Trainee",
       company: "Cognizant Technology Solutions",
-      period: "July 2025 — Present",
+      period: "July 2025 — June 2026",
+      location: "Hyderabad, Telangana",
       description:
-        "Developed custom ABAP reports, module pool programs, and SAP applications. Worked on ABAP projects and optimized ALV report performance for enterprise clients.",
-      highlights: [
-        "Built custom ALV reports reducing data retrieval time by 40%",
-        "Developed module pool programs with user-friendly interfaces",
-      ],
+        "Started my professional journey at Cognizant Technology Solutions as a Programmer Analyst Trainee.",
+      highlights: [],
     },
     {
       role: "Full Stack Web Developer / Mobile App Developer",
       company: "Personal Projects",
       period: "2022 — Present",
       description:
-        "Built and deployed multiple full-stack websites as well as mobile applications using the MERN stack and ReactNative, focusing on clean architecture, responsive design, and optimal user experience.",
+        "Built and deployed multiple full-stack websites as well as mobile applications using the MERN stack and React Native, focusing on clean architecture, responsive design, and optimal user experience.",
       highlights: [
         "Delivered 5+ production-ready web applications",
-        "Implemented real-time features using API's and databases",
+        "Implemented real-time features using APIs and databases",
         "Managed end-to-end development lifecycle",
       ],
     },
   ],
 
   projects: {
-    sap: [
-      {
-        title: "Student Records Maintenance System",
-        tech: ["SAP ABAP","Module Pool Program with Table Control"],
-        problem:
-          "Maintaining Student Records tracking led to discrepancies and delayed reporting across multiple warehouse locations.",
-        solution:
-          " Implemented Table Maintenance Generator and custom transaction code for table maintenance and module pool program with table control enabling Create, Change, and Display functionality",
-        outcome:
-          "Delivered user-friendly screens with appropriate flow logic and PAI/PBO modules",
-      },
-    ],
     web: [
       {
-        title: "YelpCamp",
-        tech: ["Node.js", "Express.js", "MongoDB", "EJS"],
+        title: "Inkwell - Blog Platform",
+        tech: [
+          "Next.js",
+          "TypeScript",
+          "Supabase",
+          "Clerk",
+          "Tailwind CSS",
+        ],
         problem:
-          "Camping enthusiasts lacked a centralized platform to share and discover campgrounds with honest reviews.",
+          "Managing blog content, user permissions, and publishing access requires a centralized platform.",
         solution:
-          "Built a community-driven platform with user authentication, campground listings, reviews, ratings, and image uploads.",
+          "Developed a full-stack blogging platform with user authentication, organization management, and role-based access control using Clerk.",
         outcome:
-          "Created a fully functional community platform with 100+ campground listings.",
-        github: "https://github.com/DharaneshKanchustambham/YelpCamp-Project",
-        live: "https://yelpcamp-al0z.onrender.com/",
+          "Integrated subscription billing with Free and Pro plans, enforcing server-side publishing quotas and plan-based image upload limits.",
+        github:
+          "https://github.com/dharaneshk2003/Inkwell-Blog_website",
+        live:
+          "https://inkwell-blog-website-phi.vercel.app/",
       },
+
       {
         title: "Ticketer",
-        tech: ["Next.js", "TypeScript", "Convex Database"],
+        tech: [
+          "Next.js",
+          "TypeScript",
+          "Supabase",
+          "Clerk",
+          "Tailwind CSS",
+          "Convex",
+        ],
         problem:
-          "Online ticket platforms struggled with high-traffic situations, leading to failed transactions.",
+          "Online ticket platforms can face performance and reservation challenges during high-traffic events.",
         solution:
-          "Built a SaaS ticketing platform with a queue-based reservation system ensuring fair, smooth ticket purchasing.",
+          "Designed a SaaS platform for event ticketing, streamlining reservations and ticket sales with a user-friendly interface and real-time updates.",
         outcome:
-          "Zero failed transactions during peak traffic with queue management.",
-        github: "https://github.com/dharaneshk2003/ticketer",
-        live: "https://ticketer-theta.vercel.app/",
+          "Maintained a robust backend with Convex for real-time data synchronization, secure APIs for ticket management, and automated background tasks using Cron.",
+        github:
+          "https://github.com/dharaneshk2003/ticketer",
+        live:
+          "https://ticketer-theta.vercel.app/",
+      },
+
+      {
+        title: "AI Collaborative Workspace",
+        tech: [
+          "Next.js",
+          "Gemini",
+          "Supabase",
+          "Prisma",
+          "Clerk",
+          "tldraw",
+        ],
+        problem:
+          "Managing documents, generating content, and collaborating on interactive canvases can require multiple separate tools.",
+        solution:
+          "Developed an AI-powered collaborative workspace where users interact with an AI agent to generate content, manage documents, and work on interactive canvases.",
+        outcome:
+          "Integrated Clerk authentication, organization management, and subscription-based feature access with Supabase and Prisma.",
+        github:
+          "https://github.com/dharaneshk2003/Ai-collaborative-workspace",
+        live:
+          "https://ai-collab-three.vercel.app/",
+      },
+
+      {
+        title: "AI E-Commerce Platform",
+        tech: [
+          "Next.js",
+          "TypeScript",
+          "Gemini",
+          "Sanity",
+          "Clerk",
+        ],
+        problem:
+          "E-commerce applications require responsive interfaces, structured product content, and secure user management.",
+        solution:
+          "Developed an AI-integrated e-commerce application using Next.js with a modern, responsive user interface.",
+        outcome:
+          "Used Sanity CMS for structured content management and Clerk for authentication and user management.",
+        github:
+          "https://github.com/dharaneshk2003/E-Commerce_AI-Integrated",
+        live:
+          "https://e-commerce-ai-integrated-studio-e-c.vercel.app/",
+      },
+
+      {
+        title: "AI Agent Chatbot",
+        tech: [
+          "Next.js",
+          "LangChain",
+          "LangGraph",
+          "Gemini",
+          "Convex",
+          "Clerk",
+        ],
+        problem:
+          "Conversational applications need intelligent agent orchestration and efficient handling of ongoing conversations.",
+        solution:
+          "Built an AI-powered conversational application using Google Gemini with LangChain and LangGraph for agent orchestration and tool calling.",
+        outcome:
+          "Implemented streaming chat responses using Server-Sent Events (SSE) and persisted conversations using Convex.",
+        github:
+          "https://github.com/dharaneshk2003/AI-Agent-ChatBot",
+        live:
+          "https://ai-agent-chat-bot-ten.vercel.app/",
       },
     ],
+
     mobile: [
       {
         title: "Business Directory App",
-        tech: ["React Native", "Expo", "Firebase"],
+        tech: [
+          "React Native",
+          "TypeScript",
+          "Clerk",
+          "Firebase",
+        ],
         problem:
-          "Users struggled to find and explore local businesses in their area with a mobile-friendly experience.",
+          "Users need an interactive platform to discover businesses, explore different business fields, and connect with businesses.",
         solution:
-          "Developed a mobile app with search, categorization, detailed listings, and map integration for business discovery.",
+          "Implemented a mobile application that lets users explore various business fields, create and grow their businesses, and receive client reviews.",
         outcome:
-          "Simplified local business discovery with intuitive mobile UX.",
-        github: "https://github.com/dharaneshk2003/business-directory",
-        live: "https://drive.google.com/file/d/1mgquMsPnPhCxY244ii_YYfXW-qEAySFo/view?pli=1",
+          "Integrated Firebase for real-time database management and Clerk for secure authentication, enabling dynamic updates and instant data synchronization.",
+        github:
+          "https://github.com/dharaneshk2003/business-directory",
+        live:
+          "https://drive.google.com/file/d/1mgquMsPnPhCxY244ii_YYfXW-qEAySFo/view?usp=sharing",
+      },
+
+      {
+        title: "Real Estate Mobile App",
+        tech: [
+          "React Native",
+          "Expo",
+          "Supabase",
+          "Clerk",
+          "NativeWind",
+        ],
+        problem:
+          "Real estate applications require an accessible mobile experience with organized navigation and responsive interfaces.",
+        solution:
+          "Developed a cross-platform real estate mobile application using React Native and Expo.",
+        outcome:
+          "Implemented file-based navigation with Expo Router and styled application interfaces using NativeWind.",
+        github:
+          "https://github.com/dharaneshk2003/real-estate",
+        live:
+          "https://drive.google.com/file/d/1PKligD03NcvXq6vS6emBAsixZ3VYRFyR/view",
+      },
+
+      {
+        title: "AI Expense Tracker App",
+        tech: [
+          "React Native",
+          "Gemini",
+          "Expo",
+          "Supabase",
+          "Clerk",
+          "NativeWind",
+        ],
+        problem:
+          "Mobile expense tracking requires a convenient application with secure authentication and reliable data management.",
+        solution:
+          "Developed a cross-platform mobile application using React Native and Expo.",
+        outcome:
+          "Integrated Clerk authentication, Supabase backend services, and secure session management.",
+        github:
+          "https://github.com/dharaneshk2003/AI-Integerated_Expense-Tracker-App",
+        live:
+          "https://drive.google.com/file/d/1F335wzyeGsFhT9pOs3HTKQxzDOZ0y8Fk/view",
       },
     ],
   },
