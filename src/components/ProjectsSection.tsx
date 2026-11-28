@@ -5,7 +5,6 @@ import { portfolioData } from "@/data/portfolio-data";
 import ScrollReveal from "./ScrollReveal";
 
 const tabs = [
-  { key: "sap", label: "SAP Projects" },
   { key: "web", label: "Web Projects" },
   { key: "mobile", label: "Mobile Projects" },
 ] as const;

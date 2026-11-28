@@ -8,7 +8,6 @@ const categories = [
   { key: "frontend", label: "Frontend" },
   { key: "backend", label: "Backend" },
   { key: "mobile", label: "Mobile" },
-  { key: "sapAbap", label: "SAP ABAP" },
   { key: "languages", label: "Languages" },
   { key: "tools", label: "Tools" },
 ] as const;
